@@ -1,5 +1,5 @@
 # CoinCheck
-- Aplicación web para consultar el precio de las criptomonedas.
+- Aplicación web para consultar el precio de las top 10 criptomonedas en el mercado.
 
 Tecnologías utilizadas
 - Vite
