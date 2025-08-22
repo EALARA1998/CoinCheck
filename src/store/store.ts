@@ -11,7 +11,7 @@ type CryptoStore = {
   fetchData: (pair: Pair) => Promise<void>
 }
 
-export const useCryptoStore = create<CryptoStore>()(devtools((set, get) => ({
+export const useCryptoStore = create<CryptoStore>()(devtools((set) => ({
   result: {} as CryptoPrice,
   cryptoCurrencies: [],
   loading: false,
