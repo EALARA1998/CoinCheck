@@ -1,31 +1,41 @@
 # CoinCheck
-- Aplicación web para consultar el precio de las top 10 criptomonedas en el mercado.
 
-Tecnologías utilizadas
-- Vite
-- React
-- TypeScript
-- HTML
-- CSS
+Web application for tracking real-time cryptocurrency prices.
 
-Diseño y arquitectura
-- Variables y funciones globales con zustand.
-- Consultas a una API externa.
-- Validacion de datos con zod.
+## Features
+- Real-time cryptocurrency price tracking
+- API data fetching and validation
+- Modal-based UI
+- Clean and user-friendly data presentation
 
-Librerías externas
-- zustand
-- zod
+## Tech Stack
+- Frontend: React, TypeScript
+- State Management: Zustand
+- Validation: Zod
+- API Integration: Public cryptocurrency API
 
-Capturas de pantalla
-![Pantalla principal](assets/screenshot%2025-08-21%1.png)
+## Environment Variables
+Create a `.env` file in the root of the project and define the following variables:
 
-Instalación
+### Backend
+-
+
+### Frontend
+-
+
+## Installation & Setup
+
+### Backend
+-
+
+### Frontend
 - npm install
 - npm run dev
 
-Funcionalidades destacadas
-- Eleccion de moneda.
-- Eleccion de las top 10 criptomonedas en el mercado.
-- Visualizacion del precio, precio mas alto y bajo, variacion en las ultimas 24 horas y cuando se realizo la ultima actualizacion.
+## What I Learned
+- Handling external APIs
+- Validating API data
+- Managing global state in frontend applications
 
+## Live Demo
+-
